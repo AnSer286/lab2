@@ -33,3 +33,12 @@ for i in range(min(a, b), 0, -1):
     if not a % i and not b % i:
         break
 print("НОД:", i)
+
+print("Задание 3")
+text = input("Введите текст для посчёта гласных: ")
+vowels = "аеёиоуыэюя"
+count = 0
+for char in text.lower():
+    if char in vowels:
+        count += 1
+print("Гласных в строке:", count)
