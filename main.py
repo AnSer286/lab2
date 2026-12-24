@@ -54,3 +54,10 @@ def gcd(a, b):
 
 c, d = ask_two_numbers()
 print("НОД через алгоритм Евклида:", gcd(c, d))
+
+print("Задание 5")
+N = int(input("Введите длину ряда чисел Фибоначчи: "))
+fib = [0, 1]
+for i in range(2, N):
+    fib.append(fib[-1] + fib[-2])
+print("Первые", N, "чисел Фибоначчи: ", fib)
