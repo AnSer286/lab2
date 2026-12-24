@@ -5,3 +5,31 @@ N, sum_odd = int(input("Введите число-границу суммиро�
 for i in range(1, N + 1, 2):
     sum_odd += i
 print("Готово. Сумма: ", sum_odd)
+
+print("Задание 2")
+
+
+def ask_two_numbers():
+    sn1 = input("Введите два числа для нахождения НОД: ")
+    if " " in sn1:
+        try:
+            sn1, sn2 = sn1.split(" ")
+            n1, n2 = int(sn1), int(sn2)
+        except:
+            print("Некорректный ввод. Попробуйте позже.")
+            return
+    else:
+        try:
+            n1 = int(sn1)
+            n2 = int(input())
+        except:
+            print("Некорректный ввод. Попробуйте позже.")
+            return
+    return n1, n2
+
+
+a, b = ask_two_numbers()
+for i in range(min(a, b), 0, -1):
+    if not a % i and not b % i:
+        break
+print("НОД:", i)
