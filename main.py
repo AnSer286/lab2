@@ -42,3 +42,15 @@ for char in text.lower():
     if char in vowels:
         count += 1
 print("Гласных в строке:", count)
+
+print("Задание 4")
+
+
+def gcd(a, b):
+    if b == 0:
+        return a
+    return gcd(b, a % b)
+
+
+c, d = ask_two_numbers()
+print("НОД через алгоритм Евклида:", gcd(c, d))
